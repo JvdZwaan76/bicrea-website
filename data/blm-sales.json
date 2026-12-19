@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "upcoming": [
     {
       "region": "Alaska",
@@ -124,19 +124,6 @@
       "bid_deadline": null,
       "states": [
         "California"
-      ]
-    },
-    {
-      "region": "National",
-      "title": "BLM Announces February 2027 Sale of Oil and Gas Leases in Arizona",
-      "link": "https://www.blm.gov/press-release/blm-announces-february-2027-sale-oil-and-gas-leases-arizona",
-      "pubDate": "Thu, 03 Dec 2026 18:02:10 +0000",
-      "text": "PHOENIX – The Bureau of Land Management today announced an oil and gas lease sale scheduled for Feb. 2, 2027, to offer 92 oil and gas parcels totaling 208,573 acres in Arizona.&nbsp; The BLM completed scoping on these parcels in July 2026 and held a public comment period that closed in September 2026 on the parcels and the related environmental analysis. A 30-day public protest period to receive additional public input opened today and will close Jan. 4, 2027.&nbsp; Leasing is the first step in the process to develop federal oil and gas resources. Before development operations can begin, an operator must submit an application for permit to drill detailing development plans. The BLM reviews applications for permits to drill, posts them for public review, conducts an environmental analysis and coordinates with state partners and stakeholders.&nbsp; All parcels that are included in a federal oil and gas lease sale include appropriate stipulations to protect important natural resources. Information on current and upcoming BLM leases is available through the National Fluid Lease Sale System . BLM lease sales are held online through Efficient Markets .&nbsp; The parcels BLM analyzed, as well as maps and instructions on how to submit a protest, are available on BLM’s ePlanning website at: https://eplanning.blm.gov/Project-Home/?id=c5f10790-8349-f111-88b4-001dd8084607 .&nbsp;",
-      "bucket": "sale",
-      "sale_date": "2027-02-02",
-      "bid_deadline": null,
-      "states": [
-        "Arizona"
       ]
     },
     {
@@ -367,6 +354,20 @@
   "results": [
     {
       "region": "National",
+      "title": "BLM Oil and Gas Lease Sale in Utah Generates $32.5 Million in Revenue",
+      "link": "https://www.blm.gov/press-release/blm-oil-and-gas-lease-sale-utah-generates-325-million-revenue",
+      "pubDate": "Fri, 18 Dec 2026 17:26:14 +0000",
+      "text": "WASHINGTON – The Bureau of Land Management leased 23 parcels totaling 35,086 acres in Utah on Dec. 17, for $32.5 million in total receipts during a quarterly oil and gas lease sale. A Dec. 15 sale in Arizona had no bids. Replacement sales will be offered in both states. Combined lease bonus bids and rentals are distributed between the federal government and state where parcels are located. &nbsp; Here are the results from each state:&nbsp; Arizona: 40 parcels, totaling 78,708 acres, received no bids. BLM will schedule a replacement sale in accordance with the Working Families Tax Cut Act, which requires replacement sales if there are no bids received on 25% or more of the acreage offered in a sale.&nbsp; Utah: 23 parcels, totaling 35,086 acres, generated $32,522,881 in revenue. BLM will also schedule a replacement sale in Utah because no bids were received on 25% or more of the acreage offered in this sale. BLM had offered 41 oil and gas parcels totaling 73,514 acres in this sale.&nbsp; The lease sales were conducted under the Working Families Tax Cut Act , which resets the royalty rate for new federal onshore oil and gas production to a minimum of 12.5%, reversing the 16.67% rate set by the Inflation Reduction Act. By lowering the federal onshore royalty rate from 16.67% to 12.5%, the Working Families Tax Cut Act, also known as the One Big Beautiful Bill Act, reduces the cost of doing business on public lands, making oil and gas development more economically attractive to industry. This is expected to spur additional leasing and drilling activity, which in turn supports increased domestic energy production and strengthens U.S. energy security.&nbsp; BLM is required by law to hold state oil and gas lease sales where lands that are appropriate for leasing have received Expressions of Interest, which are documents that propose lands to be offered for lease.&nbsp;&nbsp; Oil and gas lease sales support domestic energy production and American energy independence, while contributing to the nation’s economic and military security. Consistent with Executive Order 14154, “Unleashing American Energy,” the BLM's lease sales help meet the energy needs of U.S. citizens and solidify the nation as a global energy leader long into the future. &nbsp;&nbsp; Leasing is the first step in the process to develop federal oil and gas resources. The BLM ensures oil and gas development meets the requirements set forth by the National Environmental Policy Act of 1969 and other applicable legal authorities. &nbsp;&nbsp; Oil and gas leases are awarded for a term of 10 years and as long thereafter as there is production of oil and gas in paying quantities. Information on current and upcoming BLM leases is available through the National Fluid Lease Sale System. &nbsp;&nbsp; BLM lease sales are held online through Efficient Markets . Results are available on the National Fluid Lease Sale System . After navigating to the page, filter to the sale, scroll to the far-right column after Sale Status Reason, click the down arrow button, and select the action “View Sale Documents” to view the sale results.&nbsp;",
+      "bucket": "result",
+      "sale_date": null,
+      "states": [
+        "Arizona",
+        "Utah",
+        "Washington"
+      ]
+    },
+    {
+      "region": "National",
       "title": "BLM Oil and Gas Lease Sales in Colorado and Wyoming Generate $37.9 Million in Revenue",
       "link": "https://www.blm.gov/press-release/blm-oil-and-gas-lease-sales-colorado-and-wyoming-generate-37-million-revenue",
       "pubDate": "Fri, 11 Dec 2026 18:36:24 +0000",
@@ -488,21 +489,6 @@
         "New Mexico",
         "Oklahoma",
         "Texas"
-      ]
-    },
-    {
-      "region": "Wyoming",
-      "title": "BLM Oil and Gas Lease Sales in Colorado and Wyoming Generate $37.9 Million in Revenue",
-      "link": "https://www.blm.gov/press-release/blm-oil-and-gas-lease-sales-colorado-and-wyoming-generate-37-million-revenue",
-      "pubDate": "Fri, 11 Dec 2026 18:36:24 +0000",
-      "text": "WASHINGTON – The Bureau of Land Management leased 188 parcels totaling 260,803 acres in Colorado and Wyoming Dec. 8-10, for $37.9 million in total receipts during quarterly oil and gas lease sales. Combined lease bonus bids and rentals are distributed between the federal government and state where parcels are located. &nbsp;&nbsp; Here are the results from each state:&nbsp; Colorado: 24 parcels, totaling 22,150 acres, generated $1,088,757 in revenue. &nbsp; Nevada: 3 parcels, totaling 2,600 acres, received no bids. BLM will schedule a replacement sale. &nbsp; Wyoming: 164 parcels, totaling 238,653 acres, generated $36.8 million in revenue. &nbsp; The lease sales were conducted under the Working Families Tax Cut Act , which resets the royalty rate for new federal onshore oil and gas production to a minimum of 12.5%, reversing the 16.67% rate set by the Inflation Reduction Act. By lowering the federal onshore royalty rate from 16.67% to 12.5%, the Working Families Tax Cut Act, also known as the One Big Beautiful Bill Act, reduces the cost of doing business on public lands, making oil and gas development more economically attractive to industry. This is expected to spur additional leasing and drilling activity, which in turn supports increased domestic energy production and strengthens U.S. energy security.&nbsp; In Nevada, BLM will schedule a replacement sale to meet requirements of the Working Families Tax Cut law. The law requires a replacement sale be held if there are no bids received on 25% or more of the acreage offered during a previous sale. In Nevada's lease sale, no parcels received bids. While Nevada is more known for its mining activity than oil and gas, BLM is required by law to hold state oil and gas lease sales where lands that are appropriate for leasing have received Expressions of Interest, or EOIs, which are documents that propose lands to be offered for lease. In Nevada's December sale, the agency received EOIs for 3 parcels to be offered for lease.&nbsp;&nbsp; Oil and gas lease sales support domestic energy production and American energy independence, while contributing to the nation’s economic and military security. Consistent with Executive Order 14154, “Unleashing American Energy,” the BLM's lease sales help meet the energy needs of U.S. citizens and solidify the nation as a global energy leader long into the future. &nbsp;&nbsp; Leasing is the first step in the process to develop federal oil and gas resources. The BLM ensures oil and gas development meets the requirements set forth by the National Environmental Policy Act of 1969 and other applicable legal authorities. &nbsp;&nbsp; Oil and gas leases are awarded for a term of 10 years and as long thereafter as there is production of oil and gas in paying quantities. Information on current and upcoming BLM leases is available through the National Fluid Lease Sale System. &nbsp;&nbsp; BLM lease sales are held online through Efficient Markets . Results are available on the National Fluid Lease Sale System . After navigating to the page, filter to the sale, and select the action “View Sale Documents” to view the sale results. &nbsp;",
-      "bucket": "result",
-      "sale_date": null,
-      "states": [
-        "Colorado",
-        "Nevada",
-        "Washington",
-        "Wyoming"
       ]
     }
   ]
